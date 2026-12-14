@@ -32,7 +32,7 @@ const $ = MagicJS(scriptName, "INFO");
             obj["data"]["list"][i]["begin_time"] = 1915027200;
             obj["data"]["list"][i]["end_time"] = 1924272000;
           }
-          body = JSON.stringify(obj);
+          response = { body: JSON.stringify(obj) };
         } catch (err) {
           $.logger.error(`BiliBili开屏去广告出现异常：${err}`);
         }
